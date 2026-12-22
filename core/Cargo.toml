@@ -1,0 +1,19 @@
+[package]
+name = "safecrypt_core"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "SafeCrypt core: age-based encryption, wrapped for all platforms"
+
+[lib]
+crate-type = ["cdylib", "staticlib", "rlib"]
+
+[dependencies]
+age = { version = "0.10", features = ["armor"] }
+thiserror = "2"
+flutter_rust_bridge = "=2.13.0"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true

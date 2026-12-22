@@ -1,0 +1,5 @@
+crate: core
+rust:
+  - crate::api::*
+dart:
+  - app/lib/src/rust/api.dart
